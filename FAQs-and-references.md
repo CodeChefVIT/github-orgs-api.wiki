@@ -10,6 +10,7 @@ Some material to help you get a smooth developer journey with the application
 ```
 TOKEN=dshfisdbfbsdkfbjkdsbfjdsbfjb
 ORGANIZATION=CodeChefVIT
+REDIS_URL=redis://localhost:6379
 ```
 
 <br/>
